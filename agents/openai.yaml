@@ -1,0 +1,4 @@
+interface:
+  display_name: "Whale PPTX"
+  short_description: "Create, edit, and QA editable PPTX decks"
+  default_prompt: "Use $whale-pptx to create or edit an editable PowerPoint deck with rendered QA."
